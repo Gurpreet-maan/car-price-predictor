@@ -1,0 +1,79 @@
+{
+  "results": {
+    "Linear Regression": {
+      "r2": 0.6304809378607705,
+      "mae": 159699.38843221177,
+      "rmse": 290835.16072234634
+    },
+    "Random Forest": {
+      "r2": 0.8007431399766455,
+      "mae": 115702.97472935508,
+      "rmse": 213567.4820264691
+    },
+    "XGBoost (default)": {
+      "r2": 0.8329068422317505,
+      "mae": 114389.2421875,
+      "rmse": 195572.52322348353
+    },
+    "XGBoost (tuned)": {
+      "r2": 0.8469586372375488,
+      "mae": 110516.1953125,
+      "rmse": 187168.54436576675
+    }
+  },
+  "best_params": {
+    "model__subsample": 0.8,
+    "model__n_estimators": 300,
+    "model__min_child_weight": 1,
+    "model__max_depth": 8,
+    "model__learning_rate": 0.05,
+    "model__colsample_bytree": 0.6
+  },
+  "resid_std": 185221.4408008026,
+  "brands": [
+    "Audi",
+    "Bmw",
+    "Chevrolet",
+    "Datsun",
+    "Fiat",
+    "Ford",
+    "Honda",
+    "Hyundai",
+    "Mahindra",
+    "Maruti",
+    "Mercedes-Benz",
+    "Nissan",
+    "Other",
+    "Renault",
+    "Skoda",
+    "Tata",
+    "Toyota",
+    "Volkswagen"
+  ],
+  "fuels": [
+    "CNG",
+    "Diesel",
+    "Electric",
+    "LPG",
+    "Petrol"
+  ],
+  "seller_types": [
+    "Dealer",
+    "Individual",
+    "Trustmark Dealer"
+  ],
+  "transmissions": [
+    "Automatic",
+    "Manual"
+  ],
+  "owners": [
+    "First Owner",
+    "Fourth & Above Owner",
+    "Second Owner",
+    "Test Drive Car",
+    "Third Owner"
+  ],
+  "current_year": 2026,
+  "min_year": 1992,
+  "max_year": 2020
+}
